@@ -1,0 +1,49 @@
+*{
+    box-sizing: border-box;
+}
+
+.container{
+    width: 1490px;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 150px 1fr 120px;
+    grid-template-rows: 60px 1fr 1fr 60px;
+    grid-template-areas:
+        "A    A    A"
+        "B11  B2   B3"
+        "B12  B2   B3"
+        "C    C   C";
+    gap: 5px;
+}
+ 
+.item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: gray;
+    padding: 20px;
+}
+
+.a{
+    grid-area: A;
+}
+
+.b11{
+    grid-area: B11;
+}
+
+.b12{
+    grid-area: B12;
+}
+
+.b2{
+    grid-area: B2;
+}
+
+.b3{
+    grid-area: B3;
+}
+
+.c{
+    grid-area: C;
+}

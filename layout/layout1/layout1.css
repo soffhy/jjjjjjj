@@ -1,0 +1,50 @@
+*{
+    box-sizing: border-box;
+}
+
+.container{
+    width: 1490px;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 150px 1fr 120px;
+    grid-template-rows: 60px 1fr 1fr 60px;
+    gap: 5px;
+}
+ 
+.item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    padding: 20px;
+}
+
+.cabecera{
+    grid-column: 1/4;
+    grid-row: 1/2;
+}
+
+.L1{
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+
+.L2{
+    grid-column: 1/2;
+    grid-row: 3/4;
+}
+
+.cuerpo{
+    grid-column: 2/3;
+    grid-row: 2/4;
+}
+
+.r1{
+    grid-column: 3/4;
+    grid-row: 2/4;
+}
+
+.pie{
+    grid-column: 1/4;
+    grid-row: 4/5;
+}
